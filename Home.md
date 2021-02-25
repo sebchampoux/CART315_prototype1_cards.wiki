@@ -29,7 +29,7 @@ Here are some general observations made from my playtesters' answers, for each q
 
 > Is the goal of the game clear?
 
-Yes, if the playtester had general knowledge of the Blackjack game.  Playtesters that knew the rules figured out the prototype quickly, whereas Che wrote that he had to search for the rules on Wikipedia to understand how to play.  When I made the game, I slapped at the last minute a brief text to explain the goal, so that even a tester not familiar with Blackjack could play my prototype.  Knowing that it was not sufficient is good to know, instructions should not be an afterthought.
+Yes, if the playtester had general knowledge of the Blackjack game.  Playtesters that knew the rules figured out the prototype quickly, whereas Che wrote that he had to search for the rules on Wikipedia to understand how to play.  When I made the game, I slapped at the last minute a brief text to explain the goal, to ensure that even a tester not familiar with Blackjack could play my prototype.  Being aware that it was not sufficient is good to know, instructions should not be an afterthought.
 
 > Can you understand the progression of the game (i.e. what's going on)?
 
