@@ -1,4 +1,4 @@
-# Iterative Prototype 1 Design journal
+# Iteration 1 Design journal
 
 Prototype 1 design journal has been moved [here](https://github.com/sebchampoux/CART315_prototype1_cards/wiki/Prototype-1-Design-Journal).
 
