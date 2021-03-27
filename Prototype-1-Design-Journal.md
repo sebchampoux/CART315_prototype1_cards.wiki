@@ -47,6 +47,7 @@ I've got some very original suggestions here.  In relation to the conventional g
 * Giving the option to the player of doing stuff with his money (like buying "souvenirs" or power-ups) to motivate him/her to win
 * Adding achievements
 * Allowing the player to cheat in some way
+
 Some of these are out of the box of what you would expect of a computer card game, which I liked.  I would definitely try to implement one or many of these if I was to push this prototype further.
 
 ## Results analysis
