@@ -2,6 +2,10 @@
 
 Prototype 1 design journal has been moved [here](https://github.com/sebchampoux/CART315_prototype1_cards/wiki/Prototype-1-Design-Journal).
 
+## Choice of prototype
+
+I decided to push this prototype forward because it was the most simple and complete prototype out of the three I made.  Thus, I judged that I could complete this initial concept with a reasonable amount of efforts, whereas my two other prototypes would have taken a lot more time to complete.
+
 ## Incorporation of P1 feedback into this iteration
 
 Here are some issues that were found in prototype one, and the solutions I implemented to fix them:
