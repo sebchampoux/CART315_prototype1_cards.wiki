@@ -43,7 +43,7 @@ Testers said that the game felt responsive to the player's actions, the game's f
 
 > Did you try losing all your cash?  If yes, was the ending of the game acceptable to you?
 
-Players said that the ending, when the player ran out of money, was good and completed the game nicely.  Some players did not realized that the game ran to infinity as long as they had money left, and were unsure if there was an ending condition, such as a certain amount of cash to accumulate.
+Players said that the ending, when the player ran out of money, was good and completed the game nicely.  Some players did not realize that the game ran to infinity as long as they had money left, and were unsure if there was an ending condition, such as a certain amount of cash to accumulate.
 
 ## General analysis of feedback
 
