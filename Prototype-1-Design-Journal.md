@@ -1,5 +1,3 @@
-# Design journal for prototype 1
-
 ## Design Questions
 I've had the desire to create a card game for a while now, mostly as a programming challenge to myself.  I decided to use this first prototype as an opportunity to do it.
 
