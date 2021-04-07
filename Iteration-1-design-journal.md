@@ -12,7 +12,7 @@ Here are some issues that were found in prototype one, and the solutions I imple
 * **Improved game aesthetics**: the look of the game was not my concern in prototype 1.  For this second prototype I improved the look of the game by adding a background, better typography, and nicer buttons.
 * **Better ace value algorithm**: this fix is not a result of a playtester's feedback.  My algorithm for selecting the value of aces (1 or 11) was not very good in prototype 1.  I re-wrote this algorithm in order for the value of aces to always maximize the score of a player with respect to the constraint of not busting 21.
 
-In my prototype 1 playtest, I received many great suggestions for enhancing the game (customizable background, possibility to cheat, possibility to do stuff with your money, etc.) I did not incorporate any new features into this iteration.  My goal was to fix the problems of prototype 1 and improve the features already in the game.  If all goes well with this iteration, I will try to incorporate new features into my final version.
+In my prototype 1 playtest, I received many great suggestions for enhancing the game (customizable background, possibility to cheat, possibility to do stuff with your money, etc.) I did not incorporate any new features into this iteration.  My goal was to fix the problems of prototype 1 and improve the features already in the game.
 
 ## Design questions this prototype answers
 
