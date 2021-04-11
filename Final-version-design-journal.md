@@ -1,3 +1,5 @@
+[Download executable here](https://booink.itch.io/cart315-blackjack)
+
 ## Changes made to the final version
 
 * **Sum indicator**: as requested by some testers, I added an indicator next to each hand of card to indicate the sum of each respective hand.
