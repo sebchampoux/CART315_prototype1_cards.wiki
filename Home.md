@@ -1,1 +1,1 @@
-See sidebar for the different iterations design journal -->
+See sidebar for each iteration's design journal -->
